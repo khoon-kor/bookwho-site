@@ -1,0 +1,13 @@
+:root{color-scheme:light dark;--bg:#f2f1f7;--ink:#1c1a26;--soft:#5d596c;--key:#5641c8}
+@media (prefers-color-scheme:dark){:root{--bg:#15131c;--ink:#efedf6;--soft:#aba6bb;--key:#a998f8}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:640px;margin:0 auto;padding:48px 20px 72px}
+.app{margin:0;color:var(--key);font-weight:700}
+h1{margin:4px 0 8px;font-size:30px;line-height:1.3}
+.date{margin:0;color:var(--soft)}
+.lead{margin:24px 0;font-size:19px}
+h2{margin:40px 0 8px;font-size:21px}
+h3{margin:24px 0 4px;font-size:17px}
+p{margin:0 0 12px}
+a{color:var(--key)}
+.nav{margin-top:48px}
